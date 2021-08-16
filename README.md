@@ -1,6 +1,6 @@
 # :snake: Python 2021 夏季工作坊
 
-# :books: 課程簡介
+# :books: 課程簡介 :)
 |編號|日期與時間|課程名稱(教材)|課後測驗|
 |:--:|:----:|----|--|
 |1|8/9<br>9:30 ~ 12:30<br>14:00 ~ 17:00|課程簡介<br>Python簡介<br>認識變數與基本數學運算<br>Python數值資料型態<br>Python運算子<br>Python文字資料型態與成員運算子<br>基本輸入與輸出|[:page_with_curl:](https://connect.idoceo.net/)<br>PIN：33880|
