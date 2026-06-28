@@ -1,0 +1,19 @@
+python-docx
+docxcompose
+openpyxl
+xlsxwriter
+pandas
+python-pptx
+pypdf
+PyMuPDF
+pdfplumber
+pdf2image
+reportlab
+fpdf2
+pillow
+matplotlib
+qrcode
+markitdown
+ocrmypdf
+docx2pdf
+pywin32; platform_system == "Windows"
